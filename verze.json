@@ -1,6 +1,6 @@
 {
-  "verze": "2",
-  "popis": "První verze programu Dodací listy.",
-  "velikost": 32835415,
-  "sha256": "da8dcc9ce7a26e98e08f30963cb8b0a58f37e098efc217937e529a2a8cfc288c"
+  "verze": "3",
+  "popis": "Ceník výrobků (záložka Výrobky) a rychlý výběr výrobku v dodacím listu.",
+  "velikost": 32842790,
+  "sha256": "92d4bd41d534a0556cd7cb631d36a76bc7d0d389f8ce5d7fe5a9135ef3ccb987"
 }
