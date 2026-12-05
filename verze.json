@@ -1,6 +1,6 @@
 {
-  "verze": "3",
-  "popis": "Ceník výrobků (záložka Výrobky) a rychlý výběr výrobku v dodacím listu.",
-  "velikost": 32842790,
-  "sha256": "92d4bd41d534a0556cd7cb631d36a76bc7d0d389f8ce5d7fe5a9135ef3ccb987"
+  "verze": "4",
+  "popis": "Vlastní barevná ikona a Program → Vytvořit zástupce na ploše (jde připnout na hlavní panel).",
+  "velikost": 33694697,
+  "sha256": "1e80fd5f9c6ac96d7e73d33f4aa1a03888329b65430084427ba12054a847e2c6"
 }
